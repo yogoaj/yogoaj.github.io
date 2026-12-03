@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta name="format-detection" content="telephone=no, email=no, address=no">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Web Scraping untuk Penelitian – Ruang Statistika</title>
 <style>
@@ -217,7 +218,7 @@
     <a href="javascript:void(0)" onclick="goPage(6)" id="nav6">Sitasi APA</a>
     <a href="javascript:void(0)" onclick="goPage(7)" id="nav7">Penulis</a>
   </div>
-  <a class="portal-home" href="https://yogoaj.github.io/portal/" aria-label="Home — kembali ke portal Ruang Statistika">
+  <a class="portal-home" href="https://ruangstatistika.pages.dev/" aria-label="Home — kembali ke portal Ruang Statistika">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
       <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>
     </svg>
@@ -351,10 +352,10 @@
     <thead><tr><th>API / Sumber</th><th>Jenis Data</th><th>Akses</th><th>URL</th></tr></thead>
     <tbody>
       <tr><td><strong>BPS Web API</strong></td><td>Statistik resmi Indonesia (ekonomi, demografi, sosial)</td><td><span class="tag-key">API Key</span></td><td>webapi.bps.go.id</td></tr>
-      <tr><td><strong>SATU DATA Indonesia</strong></td><td>Data pemerintah lintas K/L</td><td>Portal; cek lisensi dataset</td><td><a href="https://data.go.id/" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
-      <tr><td><strong>DJPPR Kemenkeu</strong></td><td>Data APBN, utang, obligasi</td><td>Portal publikasi/unduhan</td><td><a href="https://www.djppr.kemenkeu.go.id/" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
+      <tr><td><strong>SATU DATA Indonesia</strong></td><td>Data pemerintah lintas K/L</td><td>Portal; cek lisensi dataset</td><td><span style="overflow-wrap:anywhere">data.go.id</span></td></tr>
+      <tr><td><strong>DJPPR Kemenkeu</strong></td><td>Data APBN, utang, obligasi</td><td>Portal publikasi/unduhan</td><td><span style="overflow-wrap:anywhere">www.djppr.kemenkeu.go.id</span></td></tr>
       <tr><td><strong>BMKG Open Data</strong></td><td>Cuaca, gempa, iklim</td><td><span class="tag-free">Gratis</span></td><td>data.bmkg.go.id</td></tr>
-      <tr><td><strong>IDX (Bursa Efek)</strong></td><td>Data saham, emiten, laporan keuangan</td><td>Portal; ketentuan data berbeda</td><td><a href="https://www.idx.co.id/" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
+      <tr><td><strong>IDX (Bursa Efek)</strong></td><td>Data saham, emiten, laporan keuangan</td><td>Portal; ketentuan data berbeda</td><td><span style="overflow-wrap:anywhere">www.idx.co.id</span></td></tr>
     </tbody>
   </table>
 
@@ -363,9 +364,9 @@
     <thead><tr><th>API / Sumber</th><th>Jenis Data</th><th>Akses</th><th>URL</th></tr></thead>
     <tbody>
       <tr><td><strong>World Bank API</strong></td><td>Indikator pembangunan dunia (200+ negara)</td><td><span class="tag-free">Gratis</span></td><td>data.worldbank.org/developers</td></tr>
-      <tr><td><strong>WHO GHO API</strong></td><td>Data kesehatan global</td><td>API; cek dokumentasi terkini</td><td><a href="https://www.who.int/data/gho/info/gho-odata-api" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
+      <tr><td><strong>WHO GHO API</strong></td><td>Data kesehatan global</td><td>API; cek dokumentasi terkini</td><td><span style="overflow-wrap:anywhere">www.who.int/data/gho/info/gho-odata-api</span></td></tr>
       <tr><td><strong>FRED (US Fed)</strong></td><td>Data ekonomi makro AS & global</td><td><span class="tag-key">API Key</span></td><td>fred.stlouisfed.org/docs/api</td></tr>
-      <tr><td><strong>Open Exchange Rates</strong></td><td>Nilai tukar mata uang</td><td>Paket dan kuota sesuai akun</td><td><a href="https://openexchangerates.org/" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
+      <tr><td><strong>Open Exchange Rates</strong></td><td>Nilai tukar mata uang</td><td>Paket dan kuota sesuai akun</td><td><span style="overflow-wrap:anywhere">openexchangerates.org</span></td></tr>
     </tbody>
   </table>
 
@@ -373,8 +374,8 @@
   <table class="api-table">
     <thead><tr><th>API / Sumber</th><th>Jenis Data</th><th>Akses</th><th>URL</th></tr></thead>
     <tbody>
-      <tr><td><strong>OpenAlex API</strong></td><td>Metadata karya ilmiah, sitasi, penulis, institusi</td><td>Kueri dasar gratis; key untuk cursor lanjutan</td><td><a href="https://help.openalex.org/api/authentication/" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
-      <tr><td><strong>Semantic Scholar</strong></td><td>Metadata jurnal, sitasi, abstrak</td><td>API; cek key dan rate limit endpoint</td><td><a href="https://www.semanticscholar.org/product/api" target="_blank" rel="noopener noreferrer">Dokumentasi / portal</a></td></tr>
+      <tr><td><strong>OpenAlex API</strong></td><td>Metadata karya ilmiah, sitasi, penulis, institusi</td><td>Kueri dasar gratis; key untuk cursor lanjutan</td><td><span style="overflow-wrap:anywhere">help.openalex.org/api/authentication</span></td></tr>
+      <tr><td><strong>Semantic Scholar</strong></td><td>Metadata jurnal, sitasi, abstrak</td><td>API; cek key dan rate limit endpoint</td><td><span style="overflow-wrap:anywhere">www.semanticscholar.org/product/api</span></td></tr>
       <tr><td><strong>CrossRef API</strong></td><td>DOI, metadata publikasi</td><td><span class="tag-free">Gratis</span></td><td>api.crossref.org</td></tr>
       <tr><td><strong>arXiv API</strong></td><td>Preprint sains, CS, ekonomi</td><td><span class="tag-free">Gratis</span></td><td>arxiv.org/help/api</td></tr>
     </tbody>
@@ -738,9 +739,9 @@ Allow: /public/</pre>
   <div class="cta-box">
     <h3>Butuh Bantuan Olah Data Web?</h3>
     <p>Dari scraping, cleaning, sampai analisis dan interpretasi — Ruang Statistika siap mendampingi.</p>
-    <a href="https://wa.me/6289655003613?text=Halo Mas Yogo, saya butuh bantuan olah data web/scraping untuk penelitian saya." class="btn-cta" target="_blank">💬 Chat WhatsApp</a>
+    <a href="https://lynk.id/ruangstatistika" class="btn-cta" target="_blank">Lihat layanan di Lynk.id</a>
     <br>
-    <a href="https://yogoaj.github.io/ruangstatistika" class="btn-cta btn-wa" target="_blank">🌐 Ruang Statistika</a>
+    <a href="https://ruangstatistika.pages.dev/" class="btn-cta btn-wa" target="_blank">🌐 Ruang Statistika</a>
   </div>
 </div>
 </div>
@@ -791,22 +792,22 @@ Allow: /public/</pre>
 
   <h2 class="sec">Kontak & Temukan Saya</h2>
   <div class="grid-2">
-    <div class="card"><h4>🌐 Website</h4><p><a href="https://yogoaj.github.io/ruangstatistika" target="_blank" style="color:var(--navy);">yogoaj.github.io/ruangstatistika</a></p></div>
-    <div class="card"><h4>💬 WhatsApp</h4><p><a href="https://wa.me/6289655003613" target="_blank" style="color:var(--navy);">+62-896-5500-3613</a></p></div>
-    <div class="card"><h4>📸 Instagram</h4><p><a href="https://instagram.com/ruangstatistika01" target="_blank" style="color:var(--navy);">@ruangstatistika01</a></p></div>
-    <div class="card"><h4>📧 Email</h4><p><a href="mailto:yj29289@gmail.com" style="color:var(--navy);">yj29289@gmail.com</a></p></div>
+    <div class="card"><h4>🌐 Website</h4><p><a href="https://ruangstatistika.pages.dev/" target="_blank" style="color:var(--navy);">ruangstatistika.pages.dev</a></p></div>
+    <div class="card"><h4>💬 WhatsApp</h4><p>+62-896-5500-3613</p></div>
+    <div class="card"><h4>📸 Instagram</h4><p>@ruangstatistika01</p></div>
+    <div class="card"><h4>📧 Email</h4><p>yj29289@gmail.com</p></div>
   </div>
 
   <h2 class="sec">Rujukan &amp; Pembaruan Materi</h2>
   <p>Ditinjau 24 November 2026. Contoh angka adalah ilustrasi; sesuaikan kesimpulan dengan data, desain, dan pedoman institusi/jurnal.</p>
   <ul>
-    <li><a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures" target="_blank" rel="noopener noreferrer">World Bank — Parameter tanggal dan pagination</a></li>
-    <li><a href="https://help.openalex.org/api/authentication/" target="_blank" rel="noopener noreferrer">OpenAlex — Autentikasi dan kuota</a></li>
-    <li><a href="https://help.openalex.org/api/paging/" target="_blank" rel="noopener noreferrer">OpenAlex — Pagination</a></li>
-    <li><a href="https://www.rfc-editor.org/rfc/rfc9309.html" target="_blank" rel="noopener noreferrer">RFC 9309 — Robots Exclusion Protocol</a></li>
+    <li>World Bank — Parameter tanggal dan pagination <span style="overflow-wrap:anywhere">(https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures)</span></li>
+    <li>OpenAlex — Autentikasi dan kuota <span style="overflow-wrap:anywhere">(https://help.openalex.org/api/authentication/)</span></li>
+    <li>OpenAlex — Pagination <span style="overflow-wrap:anywhere">(https://help.openalex.org/api/paging/)</span></li>
+    <li>RFC 9309 — Robots Exclusion Protocol <span style="overflow-wrap:anywhere">(https://www.rfc-editor.org/rfc/rfc9309.html)</span></li>
   </ul>
   <div class="ebook-footer">
-    © 2025 <a href="https://yogoaj.github.io/ruangstatistika" target="_blank">Ruang Statistika</a> · Yogo Aryo Jatmiko, SST, M.Stat<br>
+    © 2025 <a href="https://ruangstatistika.pages.dev/" target="_blank">Ruang Statistika</a> · Yogo Aryo Jatmiko, SST, M.Stat<br>
     Ebook ini boleh dibagikan secara gratis dengan mencantumkan sumber.
   </div>
 </div>
