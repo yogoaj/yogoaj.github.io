@@ -1,0 +1,17 @@
+{
+  "name": "Aurum",
+  "short_name": "Aurum",
+  "description": "Keluarga Kaya Raya Berkah",
+  "lang": "id",
+  "id": "/aurum/",
+  "scope": "/aurum/",
+  "start_url": "/aurum/",
+  "display": "standalone",
+  "background_color": "#064538",
+  "theme_color": "#064538",
+  "icons": [
+    {"src":"icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"},
+    {"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+  ]
+}
